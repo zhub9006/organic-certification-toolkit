@@ -1,0 +1,66 @@
+================================================================================
+         CHECKLIST PER AUDIT BIOLOGICO — Regolamento EU 2018/848
+================================================================================
+
+INFORMAZIONI GENERALI
+--------------------------------------------------------------
+Azienda agricola: _______________________________________
+Codice operatore biologico: ______________________________
+Data audit: _____________________________________________
+Auditore / Organismo di controllo: ________________________
+Tipo audit: [ ] Annuale  [ ] Sporadico  [ ] Pre-certificazione
+
+1. GESTIONE DELLA PRODUZIONE
+--------------------------------------------------------------
+[ ] 1.1  Piano di produzione biologica aggiornato e disponibile
+[ ] 1.2  Registro delle attività agricole (lavorazioni, semine, raccolti)
+[ ] 1.3  Mappa delle parcelle con codici identificativi
+[ ] 1.4  Rotazione colturale documentata (min. diversificazione richiesta)
+[ ] 1.5  Periodo di conversione rispettato e documentato
+
+2. INPUT AGRICOLI
+--------------------------------------------------------------
+[ ] 2.1  Elenco dei fertilizzanti/ammendanti autorizzati usati
+[ ] 2.2  Documentazione di acquisto (fatture, etichette) per ogni input
+[ ] 2.3  Nessun uso di prodotti chimici di sintesi non autorizzati
+[ ] 2.4  Registro dosi e date di applicazione dei trattamenti
+[ ] 2.5  Prodotti fitosanitari conformi all'Annex II del Reg. EU 2018/848
+
+3. TRATTAMENTI E SANITÀ VEGETALE/ANIMALE
+--------------------------------------------------------------
+[ ] 3.1  Registro trattamenti fitosanitari (prodotto, dose, parcella, data)
+[ ] 3.2  Registro veterinario (per aziende con allevamento)
+[ ] 3.3  Alimentazione animale conforme (100% biologica, deroghe documentate)
+[ ] 3.4  Vaccinazioni e trattamenti antiparassitari autorizzati
+[ ] 3.5  Benessere animale: spazio, accesso al pascolo, pratiche documentate
+
+4. TRACCIABILITÀ E SEPARAZIONE
+--------------------------------------------------------------
+[ ] 4.1  Sistema di separazione biologico/convenzionale funzionante
+[ ] 4.2  Codifica parcelle e lotti chiara e univoca
+[ ] 4.3  Registro entrata/uscita prodotti per ogni parcella
+[ ] 4.4  Etichettatura conforme (codice organismo di controllo, logo EU)
+[ ] 4.5  Documentazione di trasporto e vendita
+
+5. STOCCAGGIO E CONFEZIONAMENTO
+--------------------------------------------------------------
+[ ] 5.1  Aree stoccaggio separate o identificabili (bio vs convenzionale)
+[ ] 5.2  Pulizia e disinfezione con prodotti autorizzati
+[ ] 5.3  Registro pulizia impianti di stoccaggio/confezionamento
+[ ] 5.4  Materiali di confezionamento conformi
+
+6. DOCUMENTAZIONE E COMUNICAZIONE
+--------------------------------------------------------------
+[ ] 6.1  Contratto con organismo di controllo attivo e aggiornato
+[ ] 6.2  Notifiche annuali di attività presentate
+[ ] 6.3  Dichiarazione di conformità disponibile
+[ ] 6.4  Archivio documentale accessibile (min. 5 anni)
+
+NOTE / NON CONFORMITÀ RILEVATE:
+--------------------------------------------------------------
+______________________________________________________________
+______________________________________________________________
+______________________________________________________________
+
+Firma Auditore: _________________   Firma Operatore: _________________
+================================================================================

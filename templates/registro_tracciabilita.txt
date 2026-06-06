@@ -1,0 +1,57 @@
+================================================================================
+   REGISTRO DI TRACCIABILITÀ BIOLOGICA — Template Standard EU
+================================================================================
+
+ISTRUZIONI: Compilare per ogni lotto di prodotto biologico. Mantenere aggiornato
+e conservare per almeno 5 anni. Ogni riga corrisponde a un evento di tracciabilità.
+
+================================================================================
+SEZIONE A — PRODUZIONE (Entrata in parcella)
+================================================================================
+| ID Parcella | Data     | Operazione      | Input usato   | Quantità | Fornitore       | Doc rif. |
+|-------------|----------|-----------------|---------------|----------|-----------------|----------|
+| P-001       |__/__/____| Semina          | Seme bio IT-01| 50 kg    | BioSeed EU      | FAT-001  |
+| P-001       |__/__/____| Fertilizzazione | Compost cert. | 200 kg   | GreenCompost    | FAT-002  |
+| P-002       |__/__/____| Trattamento     | Neem oil      | 5 L      | AgriBio Supply  | FAT-003  |
+| ...         |          |                 |               |          |                 |          |
+
+================================================================================
+SEZIONE B — RACCOLTA (Uscita da parcella)
+================================================================================
+| ID Parcella | Data     | Prodotto     | Quantità | Destinazione    | Lotto uscita | Doc rif. |
+|-------------|----------|--------------|----------|-----------------|---------------|----------|
+| P-001       |__/__/____| Orzo bio     | 3 ton    | Stoccaggio A    | LOT-2024-01   | RAC-001  |
+| P-002       |__/__/____| Pomodoro bio | 1.5 ton  | Confezionamento | LOT-2024-02   | RAC-002  |
+| ...         |          |              |          |                 |               |          |
+
+================================================================================
+SEZIONE C — STOCCAGGIO / CONFEZIONAMENTO
+================================================================================
+| Lotto entrata | Data entr. | Lotto uscita | Data uscita | Quantità | Destinazione   | Doc rif. |
+|---------------|------------|--------------|-------------|----------|----------------|----------|
+| LOT-2024-01   |__/__/____  | LOT-PKG-01   | __/__/____  | 3 ton    | Distributore X | STO-001  |
+| LOT-2024-02   |__/__/____  | LOT-PKG-02   | __/__/____  | 1.5 ton  | Mercato bio    | STO-002  |
+| ...           |            |              |             |          |                |          |
+
+================================================================================
+SEZIONE D — VENDITA / DISTRIBUZIONE
+================================================================================
+| Lotto uscita | Data     | Cliente / Destinazione | Quantità | Prezzo/unità | Doc rif. |
+|--------------|----------|------------------------|----------|--------------|----------|
+| LOT-PKG-01   |__/__/____| Distributore X         | 3 ton    | €/kg _____   | VEN-001  |
+| LOT-PKG-02   |__/__/____| Mercato biologico Y    | 1.5 ton  | €/kg _____   | VEN-002  |
+| ...          |          |                        |          |              |          |
+
+================================================================================
+SEZIONE E — RETROTRACCIABILITÀ (Risalita dal lotto finale alla parcella)
+================================================================================
+| Lotto finale | Lotto confez. | Lotto raccolta | Parcella origine | Seme/Input origine | Fornitore |
+|--------------|---------------|----------------|------------------|--------------------|-----------|
+| LOT-PKG-01   | LOT-PKG-01    | LOT-2024-01    | P-001            | Seme bio IT-01     | BioSeed   |
+| LOT-PKG-02   | LOT-PKG-02    | LOT-2024-02    | P-002            | Seme bio IT-02     | BioSeed   |
+| ...          |               |                |                  |                    |           |
+
+================================================================================
+NOTA: Il registro deve consentire la risalita completa da qualsiasi prodotto
+fino alla parcella e agli input di origine (one-step forward, one-step back).
+================================================================================
